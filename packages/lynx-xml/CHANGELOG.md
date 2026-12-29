@@ -1,5 +1,11 @@
 # @lynx-js/lynx-xml
 
+## 0.5.1
+
+### Patch Changes
+
+- Unify `lynx-xml` container, multi-resource (`<script src>`, `<style src>`, `<base>`, `async`), and CLI/build documentation into `references/format.md` and `references/build.md`, remove redundant `source-blocks.md` and `compatibility.md`, and remove upward references to upper-layer skills. ([#4713](https://github.com/lynx-family/lynx-stack/pull/4713))
+
 ## 0.5.0
 
 ### Minor Changes

@@ -1,5 +1,13 @@
 # @lynx-js/skill-vanilla-lynx
 
+## 0.2.11
+
+### Patch Changes
+
+- Upgrade `check-lynxml.ts` to validate multi-resource `.lynxml` documents via `parseLynxXMLResources`, check ordered synchronous `LynxRuntime` `<script src>` loading and duplicate/lexical `LynxRuntime` conflicts, merge multi-block inline scripts for shared lexical scope analysis, and emit thread-aware `LynxRuntime` migration hints. ([#4714](https://github.com/lynx-family/lynx-stack/pull/4714))
+
+- Rewrite the `vanilla-lynx` skill around declarative `<page>`, `LynxRuntime`, `__GetPageElement()`, and Element PAPI: retire raw host lifecycle references (`main-thread.md`, `event.md`, `background.md`), merge external-bundle guides into `references/external-bundles.md`, refresh the `.lynxml` examples and evals, and update `@lynx-js/genui/lynx-xml` prompt snapshots for the refreshed Element PAPI and Element Event references. ([#4715](https://github.com/lynx-family/lynx-stack/pull/4715))
+
 ## 0.2.10
 
 ### Patch Changes

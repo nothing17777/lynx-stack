@@ -1,5 +1,14 @@
 # @lynx-js/rsbuild-plugin
 
+## 0.4.1
+
+### Patch Changes
+
+- Updated dependencies [[`0862cd7`](https://github.com/lynx-family/lynx-stack/commit/0862cd76a5e9482b4aa4598449f49193db56c9c1)]:
+  - @lynx-js/lynx-xml@0.5.1
+  - @lynx-js/web-rsbuild-server-middleware@0.33.0
+  - @lynx-js/template-webpack-plugin@0.17.2
+
 ## 0.4.0
 
 ### Minor Changes

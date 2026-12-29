@@ -1,5 +1,13 @@
 # @lynx-js/react
 
+## 0.130.3
+
+### Patch Changes
+
+- Fix a memory leak where `runOnMainThread` kept the function and its captured values alive on the background thread after the call finished. Each queued invocation now has its own callback identity, even when the same function is called repeatedly before a commit. ([#4680](https://github.com/lynx-family/lynx-stack/pull/4680))
+- Updated dependencies [[`3af6893`](https://github.com/lynx-family/lynx-stack/commit/3af689364decff61264f196f429f8d7c5bea448d)]:
+  - @lynx-js/lynx-runtime@0.0.6
+
 ## 0.130.2
 
 ### Patch Changes
